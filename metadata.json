@@ -1,0 +1,6 @@
+{
+  "name": "Peridot Twin Crystal Prism",
+  "description": "An interactive yellow and blue Peridot Twin crystal prism mandala and Newtonian birefringence explorer dedicated to davidehau78@gmail.com and isaiah9238@gmail.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
